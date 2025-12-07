@@ -1,0 +1,13 @@
+{
+  "wait_time_min": 2,
+  "wait_time_max": 8,
+  "scroll_delay_min": 1,
+  "scroll_delay_max": 3,
+  "video_watch_min": 30,
+  "video_watch_max": 120,
+  "comment_check_interval": 30,
+  "dm_check_interval": 30,
+  "max_retries": 3,
+  "retry_delay": 5
+}
+
